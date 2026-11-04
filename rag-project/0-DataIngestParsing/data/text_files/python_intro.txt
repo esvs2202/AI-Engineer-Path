@@ -1,0 +1,7 @@
+"
+Python is an object-oriented and dynamically typed programming language that enables developers to write clear and maintainable code. Created by Guido van Rossum and first released in 1991, Python has grown into one of the most widely adopted programming languages.
+
+It supports multiple programming paradigms, including procedural, object-oriented, and functional programming.
+
+With extensive standard libraries and powerful third-party packages such as NumPy, Pandas, FastAPI, and LangChain, Python is commonly used for building AI applications, data pipelines, APIs, and automation workflows.
+    

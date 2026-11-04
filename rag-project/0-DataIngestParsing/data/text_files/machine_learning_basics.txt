@@ -1,0 +1,10 @@
+"
+    Machine Learning is a subset of Artificial Intelligence that focuses on building systems capable of learning from data. The primary goal of machine learning is to develop models that can generalize from historical data and make accurate predictions on new, unseen data.
+
+    Machine learning techniques are typically categorized into three main types: supervised learning, where models learn from labeled data; unsupervised learning, where patterns are discovered in unlabeled data; and reinforcement learning, where agents learn by interacting with an environment and receiving feedback.
+
+    Popular machine learning algorithms include Linear Regression, Decision Trees, Random Forests, Support Vector Machines, and Neural Networks.
+
+    Today, machine learning powers numerous technologies, including virtual assistants, self-driving cars, medical diagnostics, and intelligent search systems.
+
+    
